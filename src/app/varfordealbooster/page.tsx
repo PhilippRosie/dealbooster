@@ -4,8 +4,8 @@ import Link from "next/link";
 import { barlowCondensed, oswald } from "../layout";
 
 import fottballAndFoot from "../assets/images/sajobbarvi/footballAndFoot.jpg";
-import bandyKillar from "../assets/images/builttoperform/bandyKillar.jpg";
-import bandyTjejer from "../assets/images/builttoperform/bandyTjejer.jpg";
+import bandyKillar from "../assets/images/sajobbarvi/bandyTjejer.jpg";
+import bandyTjejer from "../assets/images/sajobbarvi/bandyKillar.jpg";
 
 export default function VarforDealbooster() {
   return (
