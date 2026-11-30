@@ -131,9 +131,6 @@ export default function Header() {
               <Link href="/varfordealbooster" className={oswald.className}>
                 Varför Dealbooster?
               </Link>
-              <Link href="/builttoperform" className={oswald.className}>
-                Built to Perform
-              </Link>
             </nav>
           )}
         </div>
