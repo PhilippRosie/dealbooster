@@ -3,7 +3,6 @@ import Link from "next/link";
 import partnerBild from "../app/assets/images/landningssida/partnerBild.jpg";
 import sajobbarviBild from "../app/assets/images/landningssida/såjobbarviBild.png";
 import hjartefragorBild from "../app/assets/images/landningssida/hjartefragorBild.jpg";
-import builtToPerformBild from "../app/assets/images/builttoperform/builtToPerform_Card.png";
 import { oswald, barlowCondensed } from "../app/layout";
 import Image from "next/image";
 
@@ -25,7 +24,6 @@ export default function Home() {
       <link rel="preload" as="image" href={partnerBild.src} />
       <link rel="preload" as="image" href={sajobbarviBild.src} />
       <link rel="preload" as="image" href={hjartefragorBild.src} />
-      <link rel="preload" as="image" href={builtToPerformBild.src} />
       
       <div className={styles.landingPage}>
         <main className={styles.main}>
@@ -98,28 +96,6 @@ export default function Home() {
                   Med vårt upplägg kan er förening tjäna hundratusentals kronor 
                   och få sponsring.
                   Klicka vidare för att se hur enkelt det är att komma igång!
-                </p>
-              </Link>
-              <Link
-                href="/builttoperform"
-                className={`${styles.gridItem} ${styles.builtToPerformCard} ${styles.slideFromRight} ${oswald.className}`}
-              >
-                <h2>Built to Perform</h2>
-                <div className={styles.imageContainer}>
-                  <Image
-                    src={builtToPerformBild}
-                    alt="Built to Perform"
-                    width={200}
-                    height={200}
-                    className={styles.partnerImage}
-                    priority
-                    sizes="(max-width: 768px) 200px, 200px"
-                  />
-                </div>
-                <h3>Produkter som<br />föreningen vill sälja</h3>
-                <p className={barlowCondensed.className}>
-                  Built 2 Perform är moderna, användbara produkter som gör
-                  försäljningen enklare och mer självklar för hela föreningen.
                 </p>
               </Link>
             </div>
