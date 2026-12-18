@@ -1,6 +1,5 @@
 import styles from "./page.module.css";
 import Link from "next/link";
-import partnerBild from "../app/assets/images/landningssida/partnerBild.jpg";
 import sajobbarviBild from "../app/assets/images/landningssida/såjobbarviBild.png";
 import hjartefragorBild from "../app/assets/images/landningssida/hjartefragorBild.jpg";
 import { oswald, barlowCondensed } from "../app/layout";
@@ -21,7 +20,6 @@ export default function Home() {
   return (
     <>
       {/* Preload bilder för snabbare laddning */}
-      <link rel="preload" as="image" href={partnerBild.src} />
       <link rel="preload" as="image" href={sajobbarviBild.src} />
       <link rel="preload" as="image" href={hjartefragorBild.src} />
       
@@ -29,29 +27,6 @@ export default function Home() {
         <main className={styles.main}>
           <div className={styles.content}>
             <div className={styles.gridContainer}>
-              <Link
-                href="/partner"
-                className={`${styles.gridItem} ${styles.varaHafteCard} ${styles.slideFromLeft} ${oswald.className}`}
-              >
-                <h2>Samarbeten</h2>
-                <div className={styles.imageContainer}>
-                  <Image
-                    src={partnerBild}
-                    alt="Partner"
-                    width={200}
-                    height={200}
-                    className={styles.partnerImage}
-                    priority
-                    sizes="(max-width: 768px) 200px, 200px"
-                  />
-                </div>
-                <h3>Vilka är dom?</h3>
-                <p className={barlowCondensed.className}>
-                  Våra fantastiska samarbeten och partnerskap är vår största styrka!
-                  <br />
-                  Här hittar du alla föreningar och samarbetspartners.
-                </p>
-              </Link>
               <Link
                 href="/hjartefragor"
                 className={`${styles.gridItem} ${styles.varaHafteCard} ${styles.slideFromLeft} ${oswald.className}`}
