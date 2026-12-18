@@ -1,4 +1,4 @@
-.partnerPage {
+/* .partnerPage {
   width: 100%;
   min-height: 100vh;
   display: flex;
@@ -251,8 +251,8 @@
   }
 
   .partnerForeningarGrid {
-    grid-template-columns: repeat(4, 1fr); /* Tre kolumner på mobila enheter */
-    gap: 1rem; /* Minska gapet för att få plats med tre kolumner */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem; 
   }
 }
 
@@ -284,3 +284,4 @@
     margin-bottom: 2rem;
   }
 }
+ */

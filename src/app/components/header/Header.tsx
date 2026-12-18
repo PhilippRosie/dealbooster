@@ -122,9 +122,6 @@ export default function Header() {
 
           {isHomePage && (
             <nav className={styles.navLinks}>
-              <Link href="/partner" className={oswald.className}>
-                Föreningar
-              </Link>
               <Link href="/hjartefragor" className={oswald.className}>
                 Hjärtefrågor
               </Link>
@@ -152,11 +149,6 @@ export default function Header() {
             ✖
           </button>
           <ul>
-            <li>
-              <Link href="/partner" className={oswald.className} onClick={closeMenu}>
-                Föreningar
-              </Link>
-            </li>
             <li>
               <Link href="/hjartefragor" className={oswald.className} onClick={closeMenu}>
                 Hjärtefrågor
